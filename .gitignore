@@ -1,0 +1,19 @@
+﻿# data
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# env
+.env
+
+# model files
+models/*.pkl
+models/*.txt
+models/*.joblib
